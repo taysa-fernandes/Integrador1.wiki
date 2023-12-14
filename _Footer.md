@@ -1,15 +1,13 @@
 # Visão geral
 
-## Problema
+- Problema
 
-Dificuldade no controle de dietas e acompanhamento dos pacientes
+    Dificuldade no controle de dietas e acompanhamento dos pacientes
 
-## Cliente
+- Cliente
 
-Claudinei Camilo (Nutricionista)
+    Claudinei Camilo (Nutricionista)
 
-## Sistema para cadastrar dietas e acompanhar o progresso dos pacientes
-
-## Solução
+- Solução
 
 Sistema para cadastrar dietas e acompanhar o progresso dos pacientes
