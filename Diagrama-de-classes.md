@@ -1,1 +1,2 @@
-![Diagrama de classes - Diethub](https://github.com/taysa-fernandes/Integrador1/assets/62813246/7eae932d-54b4-4eb2-81db-cc2397d1f27f)
+
+![Diagrama de classes](https://github.com/taysa-fernandes/Integrador1/assets/62813246/1873ef1a-2380-4589-85bf-0b3e64c8c8ec)
