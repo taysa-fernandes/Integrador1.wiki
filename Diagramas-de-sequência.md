@@ -1,40 +1,49 @@
 ## Manter pacientes
-![Criar pacientes](https://github.com/taysa-fernandes/Integrador1/assets/62813246/a07fa9ad-e479-4511-8a7a-6c1b90b2706e)
-![Listar pacientes](https://github.com/taysa-fernandes/Integrador1/assets/62813246/79ef3f07-e575-470a-a5cf-c1021befe725)
-![Editar paciente](https://github.com/taysa-fernandes/Integrador1/assets/62813246/3f933dfe-ebb0-44ed-8bad-baa19add8f18)
-![Deletar paciente](https://github.com/taysa-fernandes/Integrador1/assets/62813246/f1cf7d6d-5b31-4a73-a485-b417b5947ac9)
+
+![Criar pacientes](https://github.com/taysa-fernandes/Integrador1/assets/62813246/79ec4af7-feaa-4a4f-9cee-d25f0737cd9e)
+![Listar pacientes](https://github.com/taysa-fernandes/Integrador1/assets/62813246/b4974f79-996d-45d6-8822-d283f00ac81e)
+![Editar paciente](https://github.com/taysa-fernandes/Integrador1/assets/62813246/f331fd0d-9bfd-4b97-baf0-d53673ff4d02)
+![Deletar paciente](https://github.com/taysa-fernandes/Integrador1/assets/62813246/93a6565d-538f-4309-b366-537d3f4bfe8b)
 
 ## Manter dietas
-![Criar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/4777b744-e9e9-4864-a1e1-570316e8c694)
-![Editar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/f4f6c974-2c12-4ba1-913a-7f1cea002078)
+
+![Criar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/f3ecaa1d-0df3-4300-b928-660109e9f6f5)
+![Editar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/b5cf4e6a-904e-4e46-a1b1-c19aa49d8e17)
+![Listar Dietas](https://github.com/taysa-fernandes/Integrador1/assets/62813246/2b584326-58ae-4010-ae81-3ea8e2d4e5aa)
+![Deletar dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/e33212b6-fa32-4f48-b1d6-b0bded486075)
+
 ## Acompanhar diário
+![Acompanhar diario alimentar](https://github.com/taysa-fernandes/Integrador1/assets/62813246/55df4ad3-e4cf-46c9-9d0e-55e72fd1b768)
 
 ## Manter formulários
-
-![Criar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/0b7392d5-e8ba-4fde-b696-96314f805ec2)
-![Listar formularios](https://github.com/taysa-fernandes/Integrador1/assets/62813246/afa368eb-63e0-4936-93af-fdedd124ad38)
-![Editar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/8a98e618-520a-46e4-abe0-303e09e79d3a)
-![Deletar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/26bec516-9137-404e-abca-3897e93a4ff5)
+![Criar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/cb6215c9-7c8f-43bf-b216-1d97b4508e4b)
+![Editar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/7c4941be-3425-40c5-bff5-f6bf45987b70)
+![Listar formularios](https://github.com/taysa-fernandes/Integrador1/assets/62813246/fef0fa02-b8c2-403d-be06-c872be34d530)
+![Deletar formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/82216a1b-232b-4e81-b2c1-6bb9c4a541c7)
 
 ## Comentar no diário
-![Comentar no diario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/184943b0-f1a4-46ed-a10e-13a2e6b7b230)
+
+![Comentar no diario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/845256b3-49ab-4088-9361-5eff47845c3f)
 
 ## Manter alimentos
-![Criar alimentos](https://github.com/taysa-fernandes/Integrador1/assets/62813246/39cb7a2a-76bc-4813-a8db-35e2e91dbb9b)
-![Editar Alimento](https://github.com/taysa-fernandes/Integrador1/assets/62813246/751e536e-fcc8-4b99-88ae-7b274dfbff12)
-![Listar Alimentos](https://github.com/taysa-fernandes/Integrador1/assets/62813246/8f7cfa3d-3f18-43cd-8499-98bb330caa0a)
-![Deletar alimento](https://github.com/taysa-fernandes/Integrador1/assets/62813246/7c90f761-9b04-48c3-a7fe-83c45c2cac68)
+
+![Criar alimentos](https://github.com/taysa-fernandes/Integrador1/assets/62813246/613270bf-b910-449e-8e00-c69a4026a69a)
+![Listar Alimentos](https://github.com/taysa-fernandes/Integrador1/assets/62813246/9ce1986f-d3fa-4cf1-b246-c39c6a56a61f)
+![Editar Alimento](https://github.com/taysa-fernandes/Integrador1/assets/62813246/1e6c64eb-a946-4c6e-b2e6-ec39a33cf8cb)
+![Deletar alimento](https://github.com/taysa-fernandes/Integrador1/assets/62813246/a2937ae3-3ed3-4218-820c-ec11df2a5a19)
 
 ## Responder formulário
-![Responder formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/3d29b7bd-1b15-48e5-8470-ca8ba5c10d12)
+
+![Responder formulario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/93292b5e-e7cd-46b8-9194-6fb3f81fe28e)
 
 ## Ver calorias diárias
 
-![Ver calorias diarias](https://github.com/taysa-fernandes/Integrador1/assets/62813246/b85149c8-68a2-4616-8c7b-deb9c0209f40)
+![Ver calorias diarias](https://github.com/taysa-fernandes/Integrador1/assets/62813246/70b395a8-9eb3-4d38-8339-c9b8c2f39c42)
 
 ## Registrar no diário
 
-![Registrar no diario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/5cd4082c-da66-4e7a-8081-cff07f6c6326)
+![Registrar no diario](https://github.com/taysa-fernandes/Integrador1/assets/62813246/93cffecf-46a9-44c9-a53b-dccd097e738d)
+
 
 
 
