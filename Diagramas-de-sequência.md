@@ -7,10 +7,10 @@
 
 ## Manter dietas
 
-![Criar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/f3ecaa1d-0df3-4300-b928-660109e9f6f5)
-![Editar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/b5cf4e6a-904e-4e46-a1b1-c19aa49d8e17)
-![Listar Dietas](https://github.com/taysa-fernandes/Integrador1/assets/62813246/2b584326-58ae-4010-ae81-3ea8e2d4e5aa)
-![Deletar dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/e33212b6-fa32-4f48-b1d6-b0bded486075)
+![Criar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/cc338251-aee1-4ed2-b4eb-a71a94ff1a52)
+![Editar Dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/6d8f63d2-9725-46a0-83ab-c679d4d503c4)
+![Listar Dietas](https://github.com/taysa-fernandes/Integrador1/assets/62813246/11e2a192-657d-47fa-9240-d99c8ddc29c6)
+![Deletar dieta](https://github.com/taysa-fernandes/Integrador1/assets/62813246/0818cc49-e6d8-4faf-9158-07dbf0cd73b2)
 
 ## Acompanhar diário
 ![Acompanhar diario alimentar](https://github.com/taysa-fernandes/Integrador1/assets/62813246/55df4ad3-e4cf-46c9-9d0e-55e72fd1b768)
